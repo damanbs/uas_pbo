@@ -259,17 +259,4 @@ classDiagram
 3. **Singleton Pattern pada `WarnetManager`**:
    Menjamin seluruh data PC, member, dan sesi dikelola oleh satu instance tunggal (`WarnetManager.getInstance()`).
 
----
-
-
-### Perintah Kompilasi & Eksekusi
-```powershell
-# Kompilasi seluruh file dalam 1 perintah
-& "C:\Program Files\Java\jdk-21.0.12\bin\javac.exe" -encoding UTF-8 -d out src\com\siberiantiger\warnet\*.java
-
-# Jalankan versi simulasi otomatis
-& "C:\Program Files\Java\jdk-21.0.12\bin\java.exe" -cp out com.siberiantiger.warnet.Main
-
-# Jalankan versi CLI interaktif
-& "C:\Program Files\Java\jdk-21.0.12\bin\java.exe" -cp out com.siberiantiger.warnet.InteractiveMain
 ```
